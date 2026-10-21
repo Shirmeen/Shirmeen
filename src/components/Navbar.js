@@ -4,7 +4,7 @@ import { SECTIONS_LIST } from '../data/heroData';
 
 export default function Navbar({ activeSection, scrollToSection, mobileMenuOpen, setMobileMenuOpen }) {
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-12 py-6 bg-[#e8e6e1]/90 backdrop-blur-sm border-b-2 border-[#111827]">
+    <nav className="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-12 py-6 bg-[#fdfbf7]/90 backdrop-blur-sm border-b-2 border-[#111827]">
       <div
         className="text-xl font-bold font-mono tracking-tighter cursor-pointer"
         onClick={() => scrollToSection('about')}
@@ -28,7 +28,7 @@ export default function Navbar({ activeSection, scrollToSection, mobileMenuOpen,
           href={`${process.env.PUBLIC_URL}/resume.pdf`}
           target="_blank"
           rel="noopener noreferrer"
-          className="border-2 border-[#111827] px-4 py-1.5 font-bold hover:bg-[#111827] hover:text-[#e8e6e1] transition-colors"
+          className="border-2 border-[#111827] px-4 py-1.5 font-bold hover:bg-[#111827] hover:text-[#fdfbf7] transition-colors"
         >
           RESUME
         </a>
@@ -44,7 +44,7 @@ export default function Navbar({ activeSection, scrollToSection, mobileMenuOpen,
 
       {/* Mobile Dropdown */}
       {mobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-[#e8e6e1] border-b-2 border-[#111827] flex flex-col px-6 py-4 gap-4 md:hidden">
+        <div className="absolute top-full left-0 right-0 bg-[#fdfbf7] border-b-2 border-[#111827] flex flex-col px-6 py-4 gap-4 md:hidden">
           {SECTIONS_LIST.map((s) => (
             <a
               key={s}
@@ -59,7 +59,7 @@ export default function Navbar({ activeSection, scrollToSection, mobileMenuOpen,
             href={`${process.env.PUBLIC_URL}/resume.pdf`}
             target="_blank"
             rel="noopener noreferrer"
-            className="border-2 border-[#111827] px-4 py-1.5 font-bold text-center hover:bg-[#111827] hover:text-[#e8e6e1] transition-colors"
+            className="border-2 border-[#111827] px-4 py-1.5 font-bold text-center hover:bg-[#111827] hover:text-[#fdfbf7] transition-colors"
           >
             RESUME
           </a>

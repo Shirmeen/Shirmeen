@@ -10,7 +10,7 @@ html {
 }
 
 body {
-  background-color: #e8e6e1;
+  background-color: #fdfbf7;
   color: #111827;
   font-family: 'Space Grotesk', sans-serif;
   overflow-x: hidden;
@@ -18,7 +18,7 @@ body {
 
 /* Scrapbook Utilities */
 .scrapbook-box {
-  background: #e8e6e1;
+  background: #fdfbf7;
   border: 2px solid #111827;
   padding: 1rem 1.5rem;
   box-shadow: 4px 4px 0px rgba(17, 24, 39, 0.1);
@@ -108,6 +108,17 @@ body {
   stroke-dasharray: 250;
   stroke-dashoffset: 0;
   animation: arrow-draw 3.5s ease-in-out infinite alternate;
+}
+
+/* Infinite marquee for SkillsSection */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee var(--marquee-speed, 35s) linear infinite;
+  animation-direction: var(--marquee-dir, normal);
 }
 
 .asterisk-divider {

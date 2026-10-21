@@ -51,13 +51,13 @@ export default function IntroductionSection() {
 
           {/* Quick Info Badges */}
           <div className="flex flex-wrap gap-2 pt-2">
-            <span className="text-xs font-mono font-bold border-2 border-[#111827] bg-[#e8e6e1] px-3 py-1 shadow-[2px_2px_0px_#111827]">
+            <span className="text-xs font-mono font-bold border-2 border-[#111827] bg-[#fdfbf7] px-3 py-1 shadow-[2px_2px_0px_#111827]">
               Lahore, Pakistan
             </span>
-            <span className="text-xs font-mono font-bold border-2 border-[#111827] bg-[#e8e6e1] px-3 py-1 shadow-[2px_2px_0px_#111827]">
+            <span className="text-xs font-mono font-bold border-2 border-[#111827] bg-[#fdfbf7] px-3 py-1 shadow-[2px_2px_0px_#111827]">
               18+ Projects Completed
             </span>
-            <span className="text-xs font-mono font-bold border-2 border-[#111827] bg-[#e8e6e1] px-3 py-1 shadow-[2px_2px_0px_#111827]">
+            <span className="text-xs font-mono font-bold border-2 border-[#111827] bg-[#fdfbf7] px-3 py-1 shadow-[2px_2px_0px_#111827]">
               Open for Opportunities
             </span>
           </div>

@@ -6,7 +6,7 @@ export default function ServicesSection() {
   return (
     <section id="services" className="py-20 border-t-2 border-[#111827] flex flex-col items-center">
       <div className="mb-16">
-        <div className="border-2 border-[#111827] px-8 py-3 bg-[#e8e6e1] text-2xl md:text-4xl font-mono font-bold tracking-widest">
+        <div className="border-2 border-[#111827] px-8 py-3 bg-[#fdfbf7] text-2xl md:text-4xl font-mono font-bold tracking-widest">
           SERVICES <span className="font-sans font-light">I OFFER</span>
         </div>
       </div>

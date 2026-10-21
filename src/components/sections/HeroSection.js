@@ -66,7 +66,7 @@ export default function HeroSection() {
               className="w-full h-full object-cover border-2 border-[#111827] shadow-[6px_6px_0px_#111827] group-hover:scale-[1.02] transition-all duration-500"
             />
             <div className="absolute -bottom-8 left-0 sm:-left-6 md:-left-12 z-20">
-              <div className="scrapbook-box animate-float-surname text-3xl md:text-5xl lg:text-6xl text-[#111827] bg-[#e8e6e1] transition-all duration-300 hover:scale-105 hover:rotate-6 hover:shadow-[8px_8px_0px_#111827] cursor-pointer">
+              <div className="scrapbook-box animate-float-surname text-3xl md:text-5xl lg:text-6xl text-[#111827] bg-[#fdfbf7] transition-all duration-300 hover:scale-105 hover:rotate-6 hover:shadow-[8px_8px_0px_#111827] cursor-pointer">
                 AAMIR
               </div>
             </div>

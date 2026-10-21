@@ -76,7 +76,7 @@ export default function Project3DShowcase({ projects }) {
               className={`px-3 py-1.5 text-xs font-mono font-bold border-2 border-[#111827] transition-all ${
                 activeCategory === cat
                   ? 'bg-[#111827] text-white shadow-[2px_2px_0px_#00f0ff]'
-                  : 'bg-[#e8e6e1] text-[#111827] hover:bg-white shadow-[2px_2px_0px_#111827]'
+                  : 'bg-[#fdfbf7] text-[#111827] hover:bg-white shadow-[2px_2px_0px_#111827]'
               }`}
             >
               {cat}
@@ -199,7 +199,7 @@ export default function Project3DShowcase({ projects }) {
             >
               <div>
                 <div className="flex justify-between items-start mb-4">
-                  <span className="p-2 border-2 border-[#111827] bg-[#e8e6e1] shadow-[2px_2px_0px_#111827]">
+                  <span className="p-2 border-2 border-[#111827] bg-[#fdfbf7] shadow-[2px_2px_0px_#111827]">
                     {proj.icon}
                   </span>
                   <div className="flex gap-2">
@@ -237,7 +237,7 @@ export default function Project3DShowcase({ projects }) {
                   {proj.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-xs font-mono font-bold border border-[#111827] px-2 py-1 bg-[#e8e6e1]"
+                      className="text-xs font-mono font-bold border border-[#111827] px-2 py-1 bg-[#fdfbf7]"
                     >
                       {tag}
                     </span>
@@ -248,7 +248,7 @@ export default function Project3DShowcase({ projects }) {
                   href={proj.link}
                   target="_blank"
                   rel="noreferrer"
-                  className="w-full flex items-center justify-center gap-1.5 py-1.5 border-2 border-[#111827] bg-[#e8e6e1] hover:bg-[#111827] hover:text-white text-[#111827] font-mono font-bold text-xs transition-colors shadow-[2px_2px_0px_#111827]"
+                  className="w-full flex items-center justify-center gap-1.5 py-1.5 border-2 border-[#111827] bg-[#fdfbf7] hover:bg-[#111827] hover:text-white text-[#111827] font-mono font-bold text-xs transition-colors shadow-[2px_2px_0px_#111827]"
                 >
                   <Github size={14} />
                   <span>VIEW REPOSITORY</span>

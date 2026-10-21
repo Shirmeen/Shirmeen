@@ -33,6 +33,7 @@ export const SECTIONS_LIST = [
   'about',
   'introduction',
   'services',
+  'skills',
   'experience',
   'projects',
   'certifications',

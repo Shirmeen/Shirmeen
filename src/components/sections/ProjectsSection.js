@@ -26,7 +26,7 @@ export default function ProjectsSection() {
     <section id="projects" className="py-20 border-t-2 border-[#111827]">
       <div className="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <div className="border-2 border-[#111827] px-6 py-2 bg-[#e8e6e1] text-xl md:text-3xl font-mono font-bold tracking-widest inline-block shadow-[4px_4px_0px_#111827] mb-2 uppercase">
+          <div className="border-2 border-[#111827] px-6 py-2 bg-[#fdfbf7] text-xl md:text-3xl font-mono font-bold tracking-widest inline-block shadow-[4px_4px_0px_#111827] mb-2 uppercase">
             FEATURED PROJECTS <Smiley />
           </div>
           <p className="text-sm text-gray-700 font-mono">

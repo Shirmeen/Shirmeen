@@ -8,6 +8,8 @@ import ExperienceSection from './components/sections/ExperienceSection';
 import ProjectsSection from './components/sections/ProjectsSection';
 import CertificationsSection from './components/sections/CertificationsSection';
 import ContactSection from './components/sections/ContactSection';
+import SkillsSection from './components/sections/SkillsSection';
+
 
 import { SECTIONS_LIST } from './data/heroData';
 
@@ -42,7 +44,7 @@ export default function Portfolio() {
   }, []);
 
   return (
-    <div className="min-h-screen relative text-[#111827]" style={{ backgroundColor: '#e8e6e1' }}>
+    <div className="min-h-screen relative text-[#111827]" style={{ backgroundColor: '#fdfbf7' }}>
 
       <Navbar
         activeSection={activeSection}
@@ -55,6 +57,7 @@ export default function Portfolio() {
         <HeroSection />
         <IntroductionSection />
         <ServicesSection />
+        <SkillsSection />
         <ExperienceSection />
         <ProjectsSection />
         <CertificationsSection />

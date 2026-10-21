@@ -8,7 +8,7 @@ export default function ExperienceSection() {
       {/* ── EXPERIENCE ── */}
       <section id="experience" className="py-20 border-t-2 border-[#111827]">
         <div className="mb-16 text-center">
-          <div className="border-2 border-[#111827] px-8 py-3 bg-[#e8e6e1] text-2xl md:text-4xl font-mono font-bold tracking-widest inline-block">
+          <div className="border-2 border-[#111827] px-8 py-3 bg-[#fdfbf7] text-2xl md:text-4xl font-mono font-bold tracking-widest inline-block">
             EXPERIENCE
           </div>
         </div>
@@ -19,7 +19,7 @@ export default function ExperienceSection() {
               key={idx}
               className="border-2 border-[#111827] bg-[#ffffff] p-8 relative shadow-[4px_4px_0px_rgba(17,24,39,0.1)]"
             >
-              <div className="absolute top-0 right-0 border-b-2 border-l-2 border-[#111827] px-3 py-1 font-mono text-xs font-bold bg-[#e8e6e1]">
+              <div className="absolute top-0 right-0 border-b-2 border-l-2 border-[#111827] px-3 py-1 font-mono text-xs font-bold bg-[#fdfbf7]">
                 {exp.duration}
               </div>
               <h3 className="font-bold text-xl mb-1 font-mono">{exp.role}</h3>
@@ -41,7 +41,7 @@ export default function ExperienceSection() {
       {/* ── EDUCATION ── */}
       <section id="education" className="py-20 border-t-2 border-[#111827]">
         <div className="mb-16 text-center">
-          <div className="border-2 border-[#111827] px-8 py-3 bg-[#e8e6e1] text-2xl md:text-4xl font-mono font-bold tracking-widest inline-block shadow-[4px_4px_0px_#111827]">
+          <div className="border-2 border-[#111827] px-8 py-3 bg-[#fdfbf7] text-2xl md:text-4xl font-mono font-bold tracking-widest inline-block shadow-[4px_4px_0px_#111827]">
             EDUCATION
           </div>
         </div>
@@ -58,7 +58,7 @@ export default function ExperienceSection() {
                     <GraduationCap size={24} className="text-[#111827]" />
                   </span>
                   {edu.duration && (
-                    <span className="border-2 border-[#111827] px-3 py-1 font-mono text-xs font-bold bg-[#e8e6e1] shadow-[2px_2px_0px_#111827]">
+                    <span className="border-2 border-[#111827] px-3 py-1 font-mono text-xs font-bold bg-[#fdfbf7] shadow-[2px_2px_0px_#111827]">
                       {edu.duration}
                     </span>
                   )}

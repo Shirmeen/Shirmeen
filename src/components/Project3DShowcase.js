@@ -17,7 +17,7 @@ export default function Project3DShowcase({ projects }) {
 
   // Filter categories with 'All' first
   const categories = ['All', 'Featured', 'Gen AI', 'Deep Learning', 'C++', 'Web Application', 'ML'];
-  
+
   const filteredProjects = useMemo(() => {
     if (activeCategory === 'All') {
       return projects;
@@ -73,11 +73,10 @@ export default function Project3DShowcase({ projects }) {
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`px-3 py-1.5 text-xs font-mono font-bold border-2 border-[#111827] transition-all ${
-                activeCategory === cat
+              className={`px-3 py-1.5 text-xs font-mono font-bold border-2 border-[#111827] transition-all ${activeCategory === cat
                   ? 'bg-[#111827] text-white shadow-[2px_2px_0px_#00f0ff]'
                   : 'bg-[#fdfbf7] text-[#111827] hover:bg-white shadow-[2px_2px_0px_#111827]'
-              }`}
+                }`}
             >
               {cat}
             </button>
@@ -88,18 +87,16 @@ export default function Project3DShowcase({ projects }) {
         <div className="border-2 border-[#111827] bg-[#ffffff] p-1 flex items-center gap-1 shadow-[2px_2px_0px_#111827]">
           <button
             onClick={() => setViewMode('orbit')}
-            className={`flex items-center gap-1.5 px-3 py-1 text-xs font-mono font-bold transition-all ${
-              viewMode === 'orbit' ? 'bg-[#111827] text-white shadow-[2px_2px_0px_#00f0ff]' : 'text-[#111827] hover:bg-gray-100'
-            }`}
+            className={`flex items-center gap-1.5 px-3 py-1 text-xs font-mono font-bold transition-all ${viewMode === 'orbit' ? 'bg-[#111827] text-white shadow-[2px_2px_0px_#00f0ff]' : 'text-[#111827] hover:bg-gray-100'
+              }`}
           >
             <Sparkles size={14} />
             <span>ORBIT STACK</span>
           </button>
           <button
             onClick={() => setViewMode('grid')}
-            className={`flex items-center gap-1.5 px-3 py-1 text-xs font-mono font-bold transition-all ${
-              viewMode === 'grid' ? 'bg-[#111827] text-white' : 'text-[#111827] hover:bg-gray-100'
-            }`}
+            className={`flex items-center gap-1.5 px-3 py-1 text-xs font-mono font-bold transition-all ${viewMode === 'grid' ? 'bg-[#111827] text-white' : 'text-[#111827] hover:bg-gray-100'
+              }`}
           >
             <Grid size={14} />
             <span>GRID VIEW</span>

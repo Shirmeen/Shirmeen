@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import HeroSection from './components/sections/HeroSection';
 import IntroductionSection from './components/sections/IntroductionSection';
 import ServicesSection from './components/sections/ServicesSection';
+import AutomationPipelineSection from './components/sections/AutomationPipelineSection';
 import ExperienceSection from './components/sections/ExperienceSection';
 import ProjectsSection from './components/sections/ProjectsSection';
 import CertificationsSection from './components/sections/CertificationsSection';
@@ -57,6 +58,7 @@ export default function Portfolio() {
         <HeroSection />
         <IntroductionSection />
         <ServicesSection />
+        <AutomationPipelineSection />
         <SkillsSection />
         <ExperienceSection />
         <ProjectsSection />

@@ -58,6 +58,22 @@ My work spans LangChain-based LLM pipelines, multi-agent orchestration, retrieva
 
 </div>
 
+<div align="center">
+
+### Core Toolset
+
+| Python | TypeScript | Rust | Kubernetes | LangChain |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) |
+
+### Profile Metrics
+
+| 18+ Projects | Open for Opportunities | Lahore, Pakistan |
+| :---: | :---: | :---: |
+| AI & Software Projects | Generative AI · ML · Data Science | Pakistan |
+
+</div>
+
 ## Featured Projects
 
 - **[ADetectPro (FYP)](https://github.com/Shirmeen/fyp)** — Early Alzheimer's detection using Bayesian Graph Neural Networks with uncertainty quantification. `Python` `Bayesian GNN` `Deep Learning`

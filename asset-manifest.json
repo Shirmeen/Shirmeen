@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Shirmeen/static/css/main.c169d905.css",
-    "main.js": "/Shirmeen/static/js/main.45562e11.js",
+    "main.css": "/Shirmeen/static/css/main.0aa7609b.css",
+    "main.js": "/Shirmeen/static/js/main.4a6a671a.js",
     "static/js/206.e251589c.chunk.js": "/Shirmeen/static/js/206.e251589c.chunk.js",
     "static/media/profile.png": "/Shirmeen/static/media/profile.e2ad958c02a680eb36fd.png",
     "index.html": "/Shirmeen/index.html"
   },
   "entrypoints": [
-    "static/css/main.c169d905.css",
-    "static/js/main.45562e11.js"
+    "static/css/main.0aa7609b.css",
+    "static/js/main.4a6a671a.js"
   ]
 }

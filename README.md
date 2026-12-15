@@ -44,12 +44,19 @@ My work spans LangChain-based LLM pipelines, multi-agent orchestration, retrieva
 
 ## Technology
 
-| Area | Technologies |
-|---|---|
-| **Programming & Databases** | Python, C/C++, SQL, PostgreSQL, JavaScript |
-| **Generative AI** | LangChain, LangGraph, Claude API, RAG, FAISS, Prompt Engineering, GANs, VAEs, Stable Diffusion, CLIP |
-| **Deep Learning & CV** | PyTorch, TensorFlow, Scikit-Learn, OpenCV, Bayesian GNNs, CNNs |
-| **Frameworks & Tools** | Django, React, REST APIs, Docker, Power BI, Git, Tableau, Linux |
+<div align="center">
+
+| Programming & Databases | Generative AI |
+| :---: | :---: |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logoColor=white) |
+| ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111) | ![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=for-the-badge&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0468BF?style=for-the-badge&logoColor=white) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-111827?style=for-the-badge&logo=openai&logoColor=white) |
+
+| Deep Learning & Computer Vision | Frameworks & Tools |
+| :---: | :---: |
+| ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) | ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
+| ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Bayesian GNN](https://img.shields.io/badge/Bayesian_GNN-7C3AED?style=for-the-badge&logoColor=white) ![CNN](https://img.shields.io/badge/CNN-111827?style=for-the-badge&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+
+</div>
 
 ## Featured Projects
 

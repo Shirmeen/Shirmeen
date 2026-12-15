@@ -1,116 +1,99 @@
-<div align="center">
+# Shirmeen Aamir
 
-# Shirmeen Aamir 
-### **Generative AI Engineer • Deep Learning Practitioner • Systems Builder**
+**Generative AI Engineer · Data Scientist · Deep Learning Practitioner**
 
-<a href="https://shirmeen.github.io/Shirmeen/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Shirmeen!+%F0%9F%91%8B;Generative+AI+Engineer;Deep+Learning+and+Computer+Vision;Always+learning%2C+always+building!+%F0%9F%9A%80" alt="Typing SVG" /></a>
-
-<br/>
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=react&logoColor=00F0FF)](https://shirmeen.github.io/Shirmeen/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shirmeen-amir-35ab81264)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shirmeenaamir112@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bd00ff?style=for-the-badge&logo=react&logoColor=white)](https://shirmeen.github.io/Shirmeen/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shirmeenaamir112@gmail.com)
 
-</div>
+I am an AI Engineer with a Data Science background, based in Lahore, Pakistan. I specialize in building production-ready generative AI systems, autonomous agent workflows, deep learning models, and computer vision applications that bridge research with reliable real-world deployment.
 
----
+My work spans LangChain-based LLM pipelines, multi-agent orchestration, retrieval-augmented generation, Bayesian Graph Neural Networks, GANs, VAEs, Stable Diffusion, structured prompting, hallucination reduction, and AI-powered web applications.
 
-### 🚀 About Me
-I am a Data Scientist and AI Engineer specializing in **Generative AI (GANs, VAEs, Stable Diffusion)**, **Deep Learning**, and **Computer Vision**. I design intelligent systems using state-of-the-art architectures, uncertainty-quantified Graph Neural Networks (GNNs), and automated agentic workflows.
+## What I Build
 
-```python
-class ShirmeenAamir:
-    def __init__(self):
-        self.role       = "Associate Generative AI Engineer"
-        self.location   = "Lahore, Pakistan"
-        self.languages  = ["Python", "C/C++", "SQL", "JavaScript", "Assembly x86"]
-        self.domains    = ["Generative AI", "Bayesian GNNs", "Computer Vision", "NLP"]
-        self.currently  = "Coordinating tech & creative systems, scaling AI workflows"
-        self.fun_fact   = "I've built a full doubly linked notepad & classic games in assembly 🎮"
-```
+- **Generative AI Engineering** — LLM pipelines, Claude API integrations, prompt engineering, and structured output parsing
+- **Agentic AI Systems** — LangGraph, tool calling, memory, RAG, and multi-agent orchestration
+- **Deep Learning & Research** — Bayesian GNNs, CNNs, GANs, VAEs, uncertainty quantification, and computer vision
+- **Data Science & Analytics** — Data pipelines, feature engineering, model evaluation, SQL, and dashboards
+- **AI Workflow Automation** — APIs and model workflows that reduce repetitive manual processes
+- **AI-Powered Web Applications** — Full-stack AI integrations with React, Django, and REST APIs
 
----
+## Experience
 
-### 💼 Work Experience
-- **Activity Coordinator** — *Crescent Model Higher Secondary School Girls Campus* (Feb 2026 – Present)
-- **Associate Generative AI Engineer** — *BIG IMMERSIVE* (Aug 2025 – Jan 2026)
+### Associate Generative AI Engineer — BIG IMMERSIVE
+**August 2025 – January 2026**
 
----
+- Built production-oriented generative AI workflows and LLM orchestration systems with LangChain and Claude.
+- Designed prompt engineering strategies for reliable, hallucination-resistant outputs.
+- Developed structured output parsers, function-calling flows, and agentic pipelines.
+- Integrated generative AI services with backend systems and modern application workflows.
 
-### 🛠️ Core Tech Stack
+### Activity Coordinator — Crescent Model Higher Secondary School, Girls Campus
+**February 2026 – Present**
 
-<div align="center">
+- Lead institutional events and cross-departmental operations.
+- Organize academic showcases, technical competitions, and collaborative workshops.
+- Coordinate communication between student teams, faculty, and administration.
+
+## Education
+
+- **Bachelor of Science in Data Science** — FAST-NUCES, Lahore (2021–2025)
+- **Intermediate in Computer Science (ICS – Physics)** — Lahore College for Women University (2019–2021)
+- **Matric** — Crescent Model Higher Secondary School
+
+## Technology
 
 | Area | Technologies |
-| :--- | :--- |
-| **Generative AI & LLMs** | `LangChain` `GANs` `VAEs` `Stable Diffusion` `CLIP` `Prompt Engineering` |
-| **Deep Learning & CV** | `PyTorch` `TensorFlow` `Scikit-Learn` `OpenCV` `Bayesian GNNs` `CNNs` |
-| **Databases & Frameworks** | `PostgreSQL` `SQL Server` `Docker` `Django` `React` `SvelteKit` |
-| **Tools & Platforms** | `Git` `Tableau` `Power BI` `Azure DevOps` `Jupyter` `Linux` |
+|---|---|
+| **Programming & Databases** | Python, C/C++, SQL, PostgreSQL, JavaScript |
+| **Generative AI** | LangChain, LangGraph, Claude API, RAG, FAISS, Prompt Engineering, GANs, VAEs, Stable Diffusion, CLIP |
+| **Deep Learning & CV** | PyTorch, TensorFlow, Scikit-Learn, OpenCV, Bayesian GNNs, CNNs |
+| **Frameworks & Tools** | Django, React, REST APIs, Docker, Power BI, Git, Tableau, Linux |
 
-</div>
+## Featured Projects
 
----
+- **[ADetectPro (FYP)](https://github.com/Shirmeen/fyp)** — Early Alzheimer's detection using Bayesian Graph Neural Networks with uncertainty quantification. `Python` `Bayesian GNN` `Deep Learning`
+- **[Generative AI Models](https://github.com/Shirmeen/Generative-Adversarial-Networks-GANs-Autoencoders-AE-Variational-Autoencoders-VAEs-)** — GANs, autoencoders, and VAEs for generative modeling and latent representations. `Python` `GANs` `VAEs`
+- **[EmoNet](https://github.com/Shirmeen/EmoNet)** — Facial expression recognition using CNNs, SVM, and Random Forest. `Python` `CNN` `SVM`
+- **[CEO Dashboard](https://github.com/Shirmeen/ceo-appp)** — Executive analytics dashboard with interactive metrics and data telemetry. `HTML` `CSS` `JavaScript`
+- **[Academic Department](https://github.com/Shirmeen/department-of-acadamics)** — Departmental web structure and layout for higher education. `HTML` `CSS`
+- **[NOTETAKE5R](https://github.com/Shirmeen/NOTETAKE5R-)** — Note-taking platform with Google Calendar OAuth synchronization. `SvelteKit` `OAuth`
+- **[Smart Gaming Picks](https://github.com/Shirmeen/smart-gaming-picks)** — Machine-learning game recommendations and success prediction. `Python` `ML`
+- **[Diabetes Prediction](https://github.com/Shirmeen/Diabetes-Prediction-Using-Concept-Hierarchies-and-Clustering)** — Diabetes prediction using concept hierarchies, binning, and clustering.
+- **[Thermal Comfort Prediction](https://github.com/Shirmeen/Thermal-Comfort-Prediction-Using-Machine-Learning-Models)** — Thermal comfort prediction using machine learning models.
 
-### 📂 Repository Directory
+### Systems & Data Structures
 
-#### 🤖 AI, Deep Learning & Generative Models
-*   **[ADetectPro (FYP)](https://github.com/Shirmeen/fyp)** — Early Alzheimer's detection using Bayesian GNNs with uncertainty quantification. `Python` `GNN` `Deep Learning`
-*   **[Generative AI Models](https://github.com/Shirmeen/Generative-Adversarial-Networks-GANs-Autoencoders-AE-Variational-Autoencoders-VAEs-)** — GANs, Autoencoders & VAEs for anomaly detection and generative modeling. `Python` `GANs` `VAEs`
-*   **[EmoNet](https://github.com/Shirmeen/EmoNet)** — Emotion analysis via CNN, SVM, and Random Forest for facial expression classification. `Python` `CNN` `SVM`
-*   **[AI Chatbot](https://github.com/Shirmeen/Chatbot)** — AI-powered chatbot using NLP techniques. `Python` `NLP` `Jupyter`
-*   **[Smart Gaming Picks](https://github.com/Shirmeen/smart-gaming-picks)** — ML-based game recommendation & success prediction engine. `ML` `NLP` `Jupyter`
-*   **[Diabetes Prediction](https://github.com/Shirmeen/Diabetes-Prediction-Using-Concept-Hierarchies-and-Clustering)** — Predicts diabetes using concept hierarchies, binning, and clustering. `Clustering` `Jupyter`
-*   **[Thermal Comfort](https://github.com/Shirmeen/Thermal-Comfort-Prediction-Using-Machine-Learning-Models)** — Predicts thermal comfort using machine learning regression and classification. `ML` `Regression`
+- **[Pacman Game](https://github.com/Shirmeen/Pacman-Game-Implementation-in-C-)** — C++ and object-oriented game implementation.
+- **[Connect-N Game](https://github.com/Shirmeen/Connect-N-Gam)** — Multiplayer Connect-N implementation in C++.
+- **[Music Playlist Manager](https://github.com/Shirmeen/Music-Playlist-Manager)** — Playlist manager using linked-list data structures.
+- **[2D Doubly Linked Notepad](https://github.com/Shirmeen/Project-Implement-a-Notepad-using-a-Two-Dimensional-Doubly-Linkedlist.)** — Notepad powered by a two-dimensional doubly linked list.
+- **[Tic-Tac-Toe](https://github.com/Shirmeen/Tic-Tac-Toe-in-Assembly-Language)** — Classic x86 Assembly language implementation.
 
-#### 🌐 Web Applications & Platforms
-*   **[NOTETAKE5R](https://github.com/Shirmeen/NOTETAKE5R-)** — Note-taking platform with Google Calendar OAuth sync and real-time backend. `SvelteKit` `OAuth` `JS`
-*   **[React Vite App](https://github.com/Shirmeen/app)** — Modern React + TypeScript + Vite application with HMR and optimized build. `React` `TS` `Vite`
-*   **[Moot 2.0](https://github.com/Shirmeen/moot2.0)** — Web application with a sleek and interactive UI. `HTML` `CSS` `JS`
-*   **[Weaver's Den](https://github.com/Shirmeen/Weaver-s-Den)** — Full-stack web app connecting users with textile manufacturers. `JavaScript` `Full Stack`
-*   **[AI Workshop](https://github.com/Shirmeen/ai-workshop)** — Interactive AI toolkit website exploring modern AI workflows. `HTML` `CSS` `JS`
-*   **[Department of Academics](https://github.com/Shirmeen/department-of-acadamics)** — Educational/Academic layout directory page. `HTML` `CSS`
-*   **[CEO App](https://github.com/Shirmeen/ceo-appp)** — Executive dashboard interface setup. `Web`
+## Certifications
 
-#### 💻 Systems Programming, Data Structures & Low-Level
-*   **[Pacman Game](https://github.com/Shirmeen/Pacman-Game-Implementation-in-C-)** — Classic Pacman in C++ built using Object-Oriented Programming (OOP) and graphics. `C++` `OOP` `Graphics`
-*   **[Connect-N Game](https://github.com/Shirmeen/Connect-N-Gam)** — Multi-player Connect-N in C++ with OOP. `C++` `OOP`
-*   **[Music Playlist Manager](https://github.com/Shirmeen/Music-Playlist-Manager)** — C++ playlist manager using doubly linked lists. `C++` `Data Structures`
-*   **[2D Doubly Linked Notepad](https://github.com/Shirmeen/Project-Implement-a-Notepad-using-a-Two-Dimensional-Doubly-Linkedlist.)** — Notepad built using a two-dimensional doubly linked list. `C++` `Data Structures`
-*   **[Tic-Tac-Toe (Assembly)](https://github.com/Shirmeen/Tic-Tac-Toe-in-Assembly-Language)** — Classic game implemented in x86 Assembly language. `Assembly` `x86`
+- [Multi AI Agent Systems](https://learn.deeplearning.ai/accomplishments/b60fc0e8-55fb-4aca-bcbf-5929472d5c89) — DeepLearning.AI
+- [10Pearls University Certificate](https://10pearlsuniversity.org/view-certificate/?cid=10PUC-6efc0be387dc98490e8a7165e27cedd46c33724bea620f84195311403) — 10Pearls University
+- [Intro to Deep Learning](https://www.kaggle.com/learn/certification/shirmeenaamir/intro-to-deep-learning) — Kaggle
+- [Intro to SQL](https://www.kaggle.com/learn/certification/shirmeenaamir/intro-to-sql) — Kaggle
+- [Data Visualization](https://www.kaggle.com/learn/certification/shirmeenaamir/data-visualization) — Kaggle
+- [Intro to Programming](https://www.kaggle.com/learn/certification/shirmeenaamir/intro-to-programming) — Kaggle
 
----
-
-### 🎖️ Certifications & Credentials
-
-- 🤖 **Multi AI Agent Systems** — *DeepLearning.AI* (2024) \| [View Certificate ↗](https://learn.deeplearning.ai/accomplishments/b60fc0e8-55fb-4aca-bcbf-5929472d5c89)
-- 🎓 **10Pearls University** — *10Pearls* (2024) \| [View Certificate ↗](https://10pearlsuniversity.org/view-certificate/?cid=10PUC-6efc0be387dc98490e8a7165e27cedd46c33724bea620f84195311403)
-- 🧠 **Intro to Deep Learning** — *Kaggle* (2024) \| [View Certificate ↗](https://www.kaggle.com/learn/certification/shirmeenaamir/intro-to-deep-learning)
-- 🗄️ **Intro to SQL** — *Kaggle* (2023) \| [View Certificate ↗](https://www.kaggle.com/learn/certification/shirmeenaamir/intro-to-sql)
-- 📊 **Data Visualization** — *Kaggle* (2023) \| [View Certificate ↗](https://www.kaggle.com/learn/certification/shirmeenaamir/data-visualization)
-- 🐍 **Intro to Programming** — *Kaggle* (2023) \| [View Certificate ↗](https://www.kaggle.com/learn/certification/shirmeenaamir/intro-to-programming)
-
----
-
-### 📈 GitHub Activities & Stats
+## GitHub Activity
 
 <div align="center">
 
 ![Profile Summary Card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shirmeen&theme=tokyonight)
-![Commit Language Card](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shirmeen&theme=tokyonight)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shirmeen&theme=tokyonight&hide_border=true&ring=00F0FF&fire=ff007f&currStreakLabel=00F0FF)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-🚀 *Let's collaborate and build something remarkable! Feel free to connect.*
-
-```javascript
-console.log("Keep inventing! 💡");
-```
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shirmeen&theme=tokyonight&hide_border=true&ring=00F0FF&fire=BD00FF&currStreakLabel=00F0FF)
 
 </div>
+
+## Connect
+
+- **Portfolio:** https://shirmeen.github.io/Shirmeen/
+- **LinkedIn:** https://linkedin.com/in/shirmeen-amir-35ab81264
+- **Email:** shirmeenaamir112@gmail.com
+
+Open to opportunities in generative AI, machine learning, and data science.

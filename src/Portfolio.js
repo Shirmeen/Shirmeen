@@ -11,6 +11,7 @@ import CertificationsSection from './components/sections/CertificationsSection';
 import ContactSection from './components/sections/ContactSection';
 import SkillsSection from './components/sections/SkillsSection';
 import SoundDock from './components/SoundDock';
+import CustomCursor from './components/CustomCursor';
 
 
 import { SECTIONS_LIST } from './data/heroData';
@@ -69,6 +70,7 @@ export default function Portfolio() {
       <ContactSection />
 
       <SoundDock />
+      <CustomCursor />
 
     </div>
   );

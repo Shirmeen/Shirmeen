@@ -121,6 +121,7 @@ src/
 │   └── projects.js                   # PROJECTS array
 └── components/
     ├── Navbar.js                     # Fixed nav bar + mobile dropdown menu
+    ├── CustomCursor.js               # Desktop crosshair reticle cursor with target lock-on
     ├── SoundDock.js                  # Floating SFX/music toggles, tap HUD & tap pulse
     ├── Certificates.tsx              # Certifications card layout (TypeScript)
     ├── Project3DShowcase.js          # Orbit card stack + grid view for projects
@@ -142,6 +143,7 @@ src/
 **Interactive Sound System:**
 - **Zero-asset Web Audio API synthesis** (`src/utils/soundEngine.js`): Generates a tactile mechanical click SFX on every tap and a warm lo-fi ambient background loop through a shared hall reverb (`ConvolverNode`) and `DynamicsCompressorNode`.
 - **Floating Sound Dock** (`src/components/SoundDock.js`): Bottom-right Neo-Brutalist HUD showing `TAPS` / `NODES` counters alongside **SFX ON/OFF** and **MUTE/PLAY MUSIC** controls.
+- **Custom Crosshair Cursor** (`src/components/CustomCursor.js`): Desktop-only precision SVG reticle that tracks the pointer, locks onto interactive elements, and recoils on click.
 
 **Content editing guide:**
 - To update personal info or nav sections → edit [`src/data/heroData.js`](src/data/heroData.js)

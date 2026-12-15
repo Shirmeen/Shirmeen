@@ -107,25 +107,30 @@ class ShirmeenAamir:
 
 ### 🗂️ Project Structure
 
-This portfolio is a React (Create React App) single-page application with a component-per-section architecture.
+This portfolio is a React (Create React App) single-page application with a component-per-section architecture and procedural Web Audio API sound effects.
 
 ```
 src/
-├── Portfolio.js                      # Root orchestrator — scroll state & layout only
+├── Portfolio.js                      # Root orchestrator — scroll state & layout
+├── utils/
+│   └── soundEngine.js                # Procedural Web Audio API click SFX & ambient loop
 ├── data/
 │   ├── heroData.js                   # HERO_DATA (name, description) + SECTIONS_LIST
 │   ├── experience.js                 # EXPERIENCE & EDUCATION arrays
 │   ├── skills.js                     # SKILLS categories with icons
-│   └── projects.js                   # PROJECTS array (19 projects)
+│   └── projects.js                   # PROJECTS array
 └── components/
     ├── Navbar.js                     # Fixed nav bar + mobile dropdown menu
+    ├── SoundDock.js                  # Floating SFX/music toggles, tap HUD & tap pulse
     ├── Certificates.tsx              # Certifications card layout (TypeScript)
     ├── Project3DShowcase.js          # Orbit card stack + grid view for projects
     ├── TeamPreview.tsx               # (Unused demo component)
     ├── sections/
     │   ├── HeroSection.js            # Hero — name, photo, animated title
     │   ├── IntroductionSection.js    # About me, focus pillars, quick badges
-    │   ├── ServicesSection.js        # Services offered (4 service cards)
+    │   ├── ServicesSection.js        # Services offered (6 service cards)
+    │   ├── AutomationPipelineSection.js # Live AI agent pipeline & terminal log
+    │   ├── SkillsSection.js          # Animated skill bars & marquee strips
     │   ├── ExperienceSection.js      # Work experience + Education cards
     │   ├── ProjectsSection.js        # Featured projects showcase
     │   ├── CertificationsSection.js  # Certifications grid
@@ -134,11 +139,16 @@ src/
         └── orbit-card-stack.tsx      # Animated orbit/fan card deck (TypeScript)
 ```
 
+**Interactive Sound System:**
+- **Zero-asset Web Audio API synthesis** (`src/utils/soundEngine.js`): Generates a tactile mechanical click SFX on every tap and a warm lo-fi ambient background loop through a shared hall reverb (`ConvolverNode`) and `DynamicsCompressorNode`.
+- **Floating Sound Dock** (`src/components/SoundDock.js`): Bottom-right Neo-Brutalist HUD showing `TAPS` / `NODES` counters alongside **SFX ON/OFF** and **MUTE/PLAY MUSIC** controls.
+
 **Content editing guide:**
 - To update personal info or nav sections → edit [`src/data/heroData.js`](src/data/heroData.js)
 - To update work/education history → edit [`src/data/experience.js`](src/data/experience.js)
 - To update skill categories → edit [`src/data/skills.js`](src/data/skills.js)
 - To add/remove projects → edit [`src/data/projects.js`](src/data/projects.js)
+- To tune click SFX or ambient loop → edit [`src/utils/soundEngine.js`](src/utils/soundEngine.js)
 - To change a section's layout/styling → edit the matching file in [`src/components/sections/`](src/components/sections/)
 
 ---

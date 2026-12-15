@@ -10,6 +10,7 @@ import ProjectsSection from './components/sections/ProjectsSection';
 import CertificationsSection from './components/sections/CertificationsSection';
 import ContactSection from './components/sections/ContactSection';
 import SkillsSection from './components/sections/SkillsSection';
+import SoundDock from './components/SoundDock';
 
 
 import { SECTIONS_LIST } from './data/heroData';
@@ -66,6 +67,8 @@ export default function Portfolio() {
       </main>
 
       <ContactSection />
+
+      <SoundDock />
 
     </div>
   );

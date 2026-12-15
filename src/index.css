@@ -700,6 +700,73 @@ body {
 }
 
 /* ════════════════════════════════════════════════════════════
+   SOUND DOCK EQUALIZER & TACTILE TAP PULSE
+   ════════════════════════════════════════════════════════════ */
+.sound-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+}
+
+.sound-eq__bar {
+  width: 2px;
+  background: #00f0ff;
+  animation: eq-bounce 0.8s ease-in-out infinite;
+}
+
+.sound-eq__bar:nth-child(1) {
+  height: 5px;
+  animation-delay: 0s;
+}
+
+.sound-eq__bar:nth-child(2) {
+  height: 10px;
+  animation-delay: 0.2s;
+}
+
+.sound-eq__bar:nth-child(3) {
+  height: 7px;
+  animation-delay: 0.4s;
+}
+
+@keyframes eq-bounce {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.tap-pulse {
+  position: fixed;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #111827;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%) scale(0.4);
+  animation: tap-pulse-anim 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.tap-pulse--target {
+  border-color: #7209b7;
+  box-shadow: 0 0 0 2px rgba(0, 240, 255, 0.35);
+}
+
+@keyframes tap-pulse-anim {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.4) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.4) rotate(45deg);
+  }
+}
+
+/* ════════════════════════════════════════════════════════════
    ACCESSIBILITY: Respect reduced-motion
    ════════════════════════════════════════════════════════════ */
 @media (prefers-reduced-motion: reduce) {
